@@ -1,0 +1,28 @@
+# dependências
+node_modules/
+.pnpm-store/
+
+# builds
+dist/
+build/
+.next/
+out/
+.turbo/
+
+# ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# logs e sistema
+*.log
+.DS_Store
+
+# editores
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# supabase local
+supabase/.branches/
+supabase/.temp/
